@@ -1,0 +1,17 @@
+{
+  "schemaId": "urn:gala:schema:publication:2.0.0",
+  "schemaVersion": "2.0.0",
+  "id": "01a2a6b4-1c52-79b8-9ec7-09dcc781663a",
+  "slug": "bernadett-blog",
+  "title": "Bernadett’s blog",
+  "description": "Bernadett’s blog",
+  "canonicalBase": "https://Bernadetthuszi.github.io/Splash-Gong/",
+  "defaultLanguage": "en-US",
+  "authors": ["gala/authors/placeholder-author.json"],
+  "socialLinks": [],
+  "policies": {
+    "terms": { "title": "Terms", "body": "gala/theme-pages/terms.md" },
+    "privacy": { "title": "Privacy", "body": "gala/theme-pages/privacy.md" }
+  },
+  "extensions": {}
+}
