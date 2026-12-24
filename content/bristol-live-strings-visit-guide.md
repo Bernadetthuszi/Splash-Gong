@@ -12,6 +12,7 @@ tags: []
 status: published
 createdAt: '2026-12-24T06:17:14.731Z'
 publishedAt: '2026-12-24T06:19:59.612Z'
+updatedAt: '2026-12-24T06:23:40.143Z'
 slug: bristol-live-strings-visit-guide
 redirects: []
 extensions: {}
